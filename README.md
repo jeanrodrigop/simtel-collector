@@ -12,8 +12,5 @@ Open [last version](../../releases/latest) and download:
 |---|---|
 | Windows | `SimtelCollector-win-Setup.exe` |
 | Linux | `SimtelCollector-linux.AppImage` (then, `chmod +x` and open) |
-| Docker | `docker pull ghcr.io/jeanrodrigop/simtel-collector:latest` |
 
 The collector updates itself automatically: it checks for new versions on startup, downloads them in the background, and installs them when you close the application.
-
-Versions marked as **pre-release** (`u*`) are for testing and submit laps to the test environment, not to the official leaderboard.
